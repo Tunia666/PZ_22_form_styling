@@ -1,6 +1,92 @@
-* , *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; min-width: 320px; font-family: Arial, sans-serif; color: #171717; background: #f5f4ef; }
-a { color: inherit; }
-button, input, textarea, select { font: inherit; }
-body{padding:48px}.page{max-width:640px;margin:0 auto}.form{display:grid;gap:20px;padding:32px;background:#fff;border:1px solid #aaa}.field{display:grid;gap:8px}input,textarea,button{width:100%;padding:14px;border:2px solid #171717;border-radius:0;background:#fff}textarea{min-height:150px;resize:vertical}button{background:#d8ff55;cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}/* TODO hover, focus, focus-visible, user-invalid, valid, placeholder, checked */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    font-family: Arial, sans-serif;
+    color: #171717;
+    background: #f5f4ef;
+    padding: 48px;
+}
+
+a {
+    color: inherit;
+}
+
+button, input, textarea, select {
+    font: inherit;
+}
+
+.page {
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.form {
+    display: grid;
+    gap: 20px;
+    padding: 32px;
+    background: #fff;
+    border: 1px solid #aaa;
+}
+
+.field {
+    display: grid;
+    gap: 8px;
+}
+
+input, textarea, button {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #171717;
+    border-radius: 0;
+    background: #fff;
+}
+
+textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+button {
+    background: #d8ff55;
+    cursor: pointer;
+}
+.field input:hover, .field textarea:hover {
+    border-color: #6c5ce7;
+}
+
+button:hover:not(:disabled) {
+    border-color: #6c5ce7;
+}
+
+.field input:focus, .field textarea:focus {
+    outline: none;
+}
+.field input:focus-visible, .field textarea:focus-visible, button:focus-visible {
+    outline: 3px solid #171717;
+    outline-offset: 3px;
+}
+.field input:valid, .field textarea:valid {
+    border-color: #3a9b59;
+}
+.field input:user-invalid, .field textarea:user-invalid {
+    border-color: #d13b3b;
+    background: #fff1f1;
+}
+button:disabled {
+    opacity: .45;
+    cursor: not-allowed;
+}
+input[type="checkbox"]:checked {
+    accent-color: #6c5ce7; 
+}
+input::placeholder, textarea::placeholder {
+    color: #6a6a6a;
+}
